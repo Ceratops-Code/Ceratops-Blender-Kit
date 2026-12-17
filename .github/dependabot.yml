@@ -1,22 +1,22 @@
 version: 2
 updates:
 - package-ecosystem: uv
-  target-branch: release/local
+  target-branch: integ
   directory: /mcp-servers/ceratops_blender_mcp
   schedule:
     interval: weekly
 - package-ecosystem: uv
-  target-branch: release/local
+  target-branch: integ
   directory: /scripts
   schedule:
     interval: weekly
 - package-ecosystem: github-actions
-  target-branch: release/local
+  target-branch: integ
   directory: /
   schedule:
     interval: weekly
 - package-ecosystem: npm
-  target-branch: release/local
+  target-branch: integ
   directory: /scripts
   schedule:
     interval: weekly
