@@ -4,19 +4,27 @@ updates:
   target-branch: integ
   directory: /mcp-servers/ceratops_blender_mcp
   schedule:
-    interval: weekly
+    interval: cron
+    cronjob: "0 6 * * *"
+    timezone: Asia/Jerusalem
 - package-ecosystem: uv
   target-branch: integ
   directory: /scripts
   schedule:
-    interval: weekly
+    interval: cron
+    cronjob: "0 6 * * *"
+    timezone: Asia/Jerusalem
 - package-ecosystem: github-actions
   target-branch: integ
   directory: /
   schedule:
-    interval: weekly
+    interval: cron
+    cronjob: "0 6 * * *"
+    timezone: Asia/Jerusalem
 - package-ecosystem: npm
   target-branch: integ
   directory: /scripts
   schedule:
-    interval: weekly
+    interval: cron
+    cronjob: "0 6 * * *"
+    timezone: Asia/Jerusalem
